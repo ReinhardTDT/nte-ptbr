@@ -65,7 +65,13 @@ O Hub não substitui o launcher oficial/Steam nem os downloads internos do jogo.
 
 Textos traduzidos de inglês para pt-BR e aplicados nos arquivos do próprio jogo, com os textos originais preservados em backup. O que ainda não tem tradução fica no idioma exibido.
 
-## 07 / SUPORTE, DOAÇÃO E DIREITOS
+## 07 / ARTE
+
+Arte oficial do jogo (slide do site oficial).
+
+<p align="center"><img src="./assets/slide.jpg" alt="Neverness to Everness — arte oficial" width="100%" /></p>
+
+## 08 / SUPORTE, DOAÇÃO E DIREITOS
 
 Relate problemas nas [Issues](https://github.com/ReinhardTDT/nte-ptbr/issues). Informe a plataforma, a versão do jogo e do Hub, os passos e a mensagem de erro. Em problemas de tradução, inclua a tela e o texto observado. Remova informações pessoais antes de enviar registros.
 
